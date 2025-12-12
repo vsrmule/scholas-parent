@@ -1,0 +1,32 @@
+class ApiConstants {
+  ApiConstants._();
+  static const String checkupdate = "/main/check_update";
+  static const String baseUrl = "http://98.70.50.9:5010/";
+  static const String galleryurl = "http://98.70.50.9:5010/static/";
+  static const String imageurl = "http://98.70.50.9:5010/uploads/get-image/";
+  static const String login = "/main/send_otp";
+  static const String verifyotp = "/main/mobilelogin";
+  static const String students = "/main/getstudents";
+  static const String studenthomework = "/main/get_students_Homework_by_id";
+  static const String studentattendance = "/main/get_student_attendance";
+  static const String examreport = "/main/parent_app_overall_report";
+  static const String examreportbyid = "/main/get_exam_reports_by_id";
+  static const String examreportbynw = "/main/get_exam_reports_by_id_tr";
+  static const String applyleave = "/leave_request_bulk_dates";
+  static const String getleaves = "/main/get_student_leave_dates";
+  static const String timetable = "/timetable";
+  static const String periods = "/periods";
+  static const String events = "/holiday/";
+  static const String gallery = "uploads/get-files/{id}/{events}";
+  static const String communication = "main/get_teachers_by_student_id";
+  static const String messagegroup = "main/get_group_chat";
+  static const String sendmessage = "/main/get_communication";
+  static const String notification = "/notifications/";
+  static const String latestnotification = "/main/get_latest_notifications";
+  static const String leavelist = "/main/get_student_leave_dates";
+  static const String feedetails = "/main/getstudentfeedetail";
+  static const String examschedule = "/main/getexamscheduleforparentapp";
+  static const String callexamamaster = "exammaster";
+  static const String examreportlatest = "/main/get_exam_results_after_approval_for_mobile";
+  static const String gallerylist = "main/gallery";
+}
