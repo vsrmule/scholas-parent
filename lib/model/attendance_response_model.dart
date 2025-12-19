@@ -60,10 +60,10 @@ class GetAttendanceWithSummary {
 }
 
 class SummaryMonth {
-  int? totalDays;
-  int? presentDays;
-  int? absentDays;
-  int? holidays;
+  double? totalDays;
+  double? presentDays;
+  double? absentDays;
+  double? holidays;
 
   SummaryMonth(
       {this.totalDays, this.presentDays, this.absentDays, this.holidays});
@@ -86,10 +86,10 @@ class SummaryMonth {
 }
 
 class SummaryTotal {
-  int? totalDays;
+  double? totalDays;
   double? presentDays;
   double? absentDays;
-  int? holidays;
+  double? holidays;
 
   SummaryTotal(
       {this.totalDays, this.presentDays, this.absentDays, this.holidays});
